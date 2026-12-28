@@ -1,70 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <!-- Main Website Pages -->
-    <url>
-        <loc>https://dailytools-six.vercel.app/</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/tools.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/about.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/contact.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/privacy-policy.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/terms-of-service.html</loc>
-    </url>
-
-    <!-- Online Tools -->
-    <url>
-        <loc>https://dailytools-six.vercel.app/word-counter.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/case-converter.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/password-generator.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/age-calculator.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/percentage-calculator.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/random-number-generator.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/gst-calculator.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/discount-calculator.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/unit-converter.html</loc>
-    </url>
-
-    <url>
-        <loc>https://dailytools-six.vercel.app/qr-code-generator.html</loc>
-    </url>
-
+  <url><loc>https://dailytools-six.vercel.app/</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/about.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/age-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/average-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/bmi-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/case-converter.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/compound-interest-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/contact.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/date-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/days-between-dates-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/decimal-to-binary-converter.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/dice-roller.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/discount-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/emi-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/gst-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/lorem-ipsum-generator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/number-to-words-converter.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/password-generator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/percentage-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/privacy-policy.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/qr-code-generator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/random-name-picker.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/random-number-generator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/remove-extra-spaces.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/roman-numeral-converter.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/simple-interest-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/terms-of-service.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/text-repeater.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/text-reverser.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/time-duration-calculator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/tools.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/unit-converter.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/username-generator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/uuid-generator.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/word-counter.html</loc></url>
+  <url><loc>https://dailytools-six.vercel.app/word-frequency-counter.html</loc></url>
 </urlset>
