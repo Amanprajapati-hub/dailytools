@@ -661,3 +661,21 @@ button:focus-visible {
 .tool-link {
     margin-top: auto;
 }
+/* GUIDES */
+.guide { max-width: 800px; padding: 48px 0 70px; color: var(--text); }
+.guide h1 { color: var(--dark); font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.25; margin-bottom: 14px; }
+.guide h2 { color: var(--dark); font-size: 1.3rem; margin: 32px 0 10px; }
+.guide p, .guide ul { margin-bottom: 14px; }
+.guide ul, .guide ol { padding-left: 22px; }
+.guide ol { margin-bottom: 14px; }
+.guide a { color: var(--primary-dark); text-decoration: underline; }
+.guide-meta { font-size: 0.85rem; color: var(--muted); }
+.table-wrap { overflow-x: auto; margin: 16px 0; }
+.guide table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.guide th, .guide td { border: 1px solid var(--border); padding: 9px 11px; text-align: left; }
+.guide th { background: var(--primary-light); color: var(--dark); }
+.guide-card, .guide-tools { border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; margin: 18px 0; }
+.guide-card h2 { margin: 0 0 6px; }
+.guide-tools a { margin-right: 14px; display: inline-block; }
+.related-guide { max-width: 850px; margin: 0 auto 48px; width: 90%; padding: 18px 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--primary-light); }
+.related-guide a { color: var(--primary-dark); font-weight: 700; text-decoration: underline; }

@@ -9,6 +9,7 @@
     <meta name="robots" content="index, follow">
 
     <title>Free Age Calculator - Calculate Your Exact Age | DailyTools</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
     <link rel="canonical" href="https://dailytools-six.vercel.app/age-calculator.html">
 
@@ -258,6 +259,8 @@
             }
         }
     </style>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8621960584790241"
+     crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -272,6 +275,7 @@
             <a href="index.html">Home</a>
             <a href="tools.html" class="active">All Tools</a>
             <a href="index.html#categories">Categories</a>
+            <a href="guides.html">Guides</a>
             <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
         </div>
@@ -536,17 +540,9 @@
                         </p>
                     </div>
 
-                    <div class="faq-item">
-                        <h3>2. Is the DailyTools Age Calculator free?</h3>
-
-                        <p>
-                            Yes. You can use the Age Calculator without creating
-                            an account or paying a usage fee.
-                        </p>
-                    </div>
 
                     <div class="faq-item">
-                        <h3>3. Does the calculator include months and days?</h3>
+                        <h3>2. Does the calculator include months and days?</h3>
 
                         <p>
                             Yes. In addition to complete years, the result displays
@@ -555,7 +551,7 @@
                     </div>
 
                     <div class="faq-item">
-                        <h3>4. Can I enter a future date?</h3>
+                        <h3>3. Can I enter a future date?</h3>
 
                         <p>
                             No. A future date cannot be used as a date of birth,
@@ -565,7 +561,7 @@
                     </div>
 
                     <div class="faq-item">
-                        <h3>5. Does the result change over time?</h3>
+                        <h3>4. Does the result change over time?</h3>
 
                         <p>
                             Yes. The calculator uses the current date, so your
@@ -574,7 +570,7 @@
                     </div>
 
                     <div class="faq-item">
-                        <h3>6. Can I calculate someone else's age?</h3>
+                        <h3>5. Can I calculate someone else's age?</h3>
 
                         <p>
                             Yes. You can enter any valid past date of birth to
@@ -588,6 +584,7 @@
         </div>
     </section>
 
+<aside class="related-guide">Read the guide: <a href="guide-counting-days-between-dates.html">How to count days between dates correctly</a></aside>
 </main>
 
 <footer class="footer">
@@ -604,6 +601,7 @@
         <div class="footer-links">
             <a href="index.html">Home</a>
             <a href="tools.html">All Tools</a>
+            <a href="guides.html">Guides</a>
             <a href="about.html">About</a>
             <a href="privacy-policy.html">Privacy Policy</a>
             <a href="terms-of-service.html">Terms of Service</a>
@@ -666,26 +664,25 @@
             return;
         }
 
-        let years = currentDate.getFullYear() - birthDate.getFullYear();
-        let months = currentDate.getMonth() - birthDate.getMonth();
-        let days = currentDate.getDate() - birthDate.getDate();
-
-        if (days < 0) {
-            months--;
-
-            const daysInPreviousMonth = new Date(
-                currentDate.getFullYear(),
-                currentDate.getMonth(),
-                0
-            ).getDate();
-
-            days += daysInPreviousMonth;
+        // Count whole months first. A birth day that does not exist in a
+        // shorter month (for example the 31st) falls on its last day.
+        function addMonths(count) {
+            const first = new Date(year, month - 1 + count, 1);
+            const last = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
+            return new Date(first.getFullYear(), first.getMonth(), Math.min(day, last));
         }
 
-        if (months < 0) {
-            years--;
-            months += 12;
+        let totalMonths =
+            (currentDate.getFullYear() - year) * 12 +
+            (currentDate.getMonth() - (month - 1));
+
+        if (addMonths(totalMonths) > currentDate) {
+            totalMonths--;
         }
+
+        const years = Math.floor(totalMonths / 12);
+        const months = totalMonths % 12;
+        const days = Math.round((currentDate - addMonths(totalMonths)) / 86400000);
 
         yearsOutput.textContent = years;
         monthsOutput.textContent = months;
